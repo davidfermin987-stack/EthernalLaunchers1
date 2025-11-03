@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ethernal Launcher</title>
+  <link rel="icon" href="🔥" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #141414, #2c2c2c);
+      color: white;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+    }
+    h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #ff4a4a;
+    }
+    button {
+      margin: 10px;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 12px;
+      background: #ff4a4a;
+      color: white;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:hover {
+      background: #ff6666;
+      transform: scale(1.05);
+    }
+    footer {
+      margin-top: 30px;
+      font-size: 0.8em;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🔥 Ethernal Launcher 🔥</h1>
+    <p>Descarga los mods y entra al evento</p>
+    <button onclick="descargarMods()">📦 Descargar Mods</button>
+    <button onclick="entrarServidor()">🎮 Iniciar Evento</button>
+  </div>
+  <footer>Infernal Events © 2025</footer>
+
+  <script>
+    function descargarMods() {
+      const enlace = "https://drive.google.com/drive/folders/1Rw98LuQ2HFkOG8HDo7N2SZn1Gw3Gd-6v";
+      window.location.href = enlace;
+    }
+
+    function entrarServidor() {
+      const servidor = "minecraft://?addExternalServer=Infernal Evento|na81.aternos.me:60240";
+      window.location.href = servidor;
+    }
+  </script>
+</body>
+</html>
